@@ -1,7 +1,9 @@
-All messages will be in the form of 
+All messages will be in the form of
 ```
-{"op":"code", "payload":"some data"}
+{"op":"CODE", "payload":"some data"}
 ```
+Where CODE is uppercased.
+
 For simplicity, payloads from client to server should be simple flat primitive data.
 payloads from server to client can be of any type, including stringified json.
 
@@ -9,7 +11,19 @@ payloads from server to client can be of any type, including stringified json.
 
 Client can send any of these ops to server.
 
+| op          | payload | response                                     | notes                     |
+|-------------|---------|----------------------------------------------|---------------------------|
+| ECHO        | string  | { op : "ECHO_RESPONSE", payload : string }   | only used for development |
+| CREATE_ROOM | none    | { op : "ROOM_CREATED", payload : room code } |                           |
+|             |         |                                              |                           |
+
 
 ## Client Interface
 
 Server can send any of these ops to client.
+
+| op            | payload | example                                    | notes                                     |
+|---------------|---------|--------------------------------------------|-------------------------------------------|
+| ECHO_RESPONSE | string  | { op : "ECHO_RESPONSE", payload : string } | only used for development                 |
+| ROOM_CREATED  | none    | { op : "ROOM_CREATED", payload : "XLRT" }  | store room code and switch to LobbyScreen |
+|               |         |                                            |                                           |
