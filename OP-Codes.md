@@ -15,7 +15,7 @@ Client can send any of these ops to server.
 |-------------|---------|----------------------------------------------|---------------------------|
 | ECHO        | string  | { op : "ECHO_RESPONSE", payload : string }   | only used for development |
 | CREATE_ROOM | none    | { op : "ROOM_CREATED", payload : room code } |                           |
-|             |         |                                              |                           |
+| JOIN_ROOM   | string  | { op : "ROOM_JOINED" }                       |                           |
 
 
 ## Client Interface
@@ -26,4 +26,4 @@ Server can send any of these ops to client.
 |---------------|---------|--------------------------------------------|-------------------------------------------|
 | ECHO_RESPONSE | string  | { op : "ECHO_RESPONSE", payload : string } | only used for development                 |
 | ROOM_CREATED  | none    | { op : "ROOM_CREATED", payload : "XLRT" }  | store room code and switch to LobbyScreen |
-|               |         |                                            |                                           |
+| ROOM_JOINED   | none    | { op : "ROOM_JOINED" }                     |                                           |
