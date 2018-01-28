@@ -40,3 +40,4 @@ Server can send any of these ops to client.
 | DISCONNECT | none | { op : "DISCONNECT" } | Opponent disconnected |
 | RGE_TRIGGERED | int | { op : "RGE_TRIGGERED", payload : "{ \"id\" : 1 } | Server side event, notifying UI of triggered RGE |
 | RGE | int | { op : "RGE", payload : "{ \"id\" : 1 } | as a response to **declining** payment, RGE is enacted |
+| RGE_PAYMENT_CONFIRMED | int | { op : "RGE_PAYMENT_CONFIRMED", payload : "{ \"money\" : -200 } | as a response to **declining** payment, RGE modal is closed, money is updated |
