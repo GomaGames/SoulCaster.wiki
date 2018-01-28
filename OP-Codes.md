@@ -16,6 +16,7 @@ Client can send any of these ops to server.
 | ECHO        | string  | { op : "ECHO_RESPONSE", payload : string }   | only used for development |
 | CREATE_ROOM | none    | { op : "ROOM_CREATED", payload : room code } |                           |
 | JOIN_ROOM   | string  | { op : "ROOM_JOINED" }                       |                           |
+| START_GAME  | string  | { op : "GAME_STARTED" }                      | broadcasted to both players |
 
 
 ## Client Interface
@@ -28,3 +29,4 @@ Server can send any of these ops to client.
 | ROOM_CREATED  | none    | { op : "ROOM_CREATED", payload : "XLRT" }  | store room code and switch to LobbyScreen |
 | JOIN_ROOM_ERROR| string    | { op : "JOIN_ROOM_ERROR", payload error message } |                                           |
 | PLAYER_JOINED   | none    | { op : "PLAYER_JOINED" }                     |                                           |
+| GAME_STARTED    | none    | { op : "GAME_STARTED" }                      | transitions players to GameScreet      |
