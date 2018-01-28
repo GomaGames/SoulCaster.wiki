@@ -19,6 +19,8 @@ Client can send any of these ops to server.
 | START_GAME  | string  | { op : "GAME_STARTED", { "health" : 1000, "money" : 0, "income" : 5 } }                      | broadcasted to both players |
 | ATTACK      | none    | { op : "ATTACK" }                            |                           |
 | PURCHASE_UPGRADE | integer | { op : "PURCHASE_UPGRADE", id }         | id is the Upgrade.id      |
+| RGE_PAID | int | { op : "RGE_PAID", payload : "{ \"id\" : 1 } | as a response to RGE_TRIGGERED |
+| RGE_DECLINED | int | { op : "RGE_DECLINED", payload : "{ \"id\" : 1 } | as a response to RGE_TRIGGERED |
 
 ## Client Interface
 
@@ -35,3 +37,5 @@ Server can send any of these ops to client.
 | OBTAIN_UPGRADE  | { id, money, health } | { op : "OBTAIN_UPGRADE", payload : "{ \"id\" : 1, \"health\" : \"880\", \"money\" : \"20\" }" }                    |  |
 | SET_MONEY  | int | { op : "SET_MONEY", payload : 320 }                    |  |
 | DISCONNECT | none | { op : "DISCONNECT" } | Opponent disconnected |
+| RGE_TRIGGERED | int | { op : "RGE_TRIGGERED", payload : "{ \"id\" : 1 } | Server side event, notifying UI of triggered RGE |
+| RGE | int | { op : "RGE", payload : "{ \"id\" : 1 } | as a response to **declining** payment, RGE is enacted |
