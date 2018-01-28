@@ -18,7 +18,7 @@ Client can send any of these ops to server.
 | JOIN_ROOM   | string  | { op : "ROOM_JOINED" }                       |                           |
 | START_GAME  | string  | { op : "GAME_STARTED", { "health" : 1000, "money" : 0, "income" : 5 } }                      | broadcasted to both players |
 | ATTACK      | none    | { op : "ATTACK" }                            |                           |
-
+| PURCHASE_UPGRADE | integer | { op : "PURCHASE_UPGRADE", id }         | id is the Upgrade.id      |
 
 ## Client Interface
 
@@ -30,5 +30,6 @@ Server can send any of these ops to client.
 | ROOM_CREATED  | none    | { op : "ROOM_CREATED", payload : "XLRT" }  | store room code and switch to LobbyScreen |
 | JOIN_ROOM_ERROR| string    | { op : "JOIN_ROOM_ERROR", payload error message } |                                           |
 | PLAYER_JOINED   | none    | { op : "PLAYER_JOINED" }                     |                                           |
-| GAME_STARTED    | none    | { op : "GAME_STARTED", { "health" : 1000, "money" : 0, "income" : 5 } } }                      | transitions players to GameScreen      |
+| GAME_STARTED    | { health, money, income } | { op : "GAME_STARTED", { "health" : 1000, "money" : 0, "income" : 5 } } }                      | transitions players to GameScreen      |
 | RECEIVE_ATTACK  | none    | { op : "RECEIVE_ATTACK", payload : "{ \"health\" : \"980\" }" }                    |  |
+| OBTAIN_UPGRADE  | { id, money, health } | { op : "OBTAIN_UPGRADE", payload : "{ \"id\" : 1, \"health\" : \"880\", \"money\" : \"20\" }" }                    |  |
