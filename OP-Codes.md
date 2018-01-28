@@ -33,4 +33,4 @@ Server can send any of these ops to client.
 | GAME_STARTED    | { health, money, income } | { op : "GAME_STARTED", { "health" : 1000, "money" : 0, "income" : 5 } } }                      | transitions players to GameScreen      |
 | RECEIVE_ATTACK  | none    | { op : "RECEIVE_ATTACK", payload : "{ \"health\" : \"980\" }" }                    |  |
 | OBTAIN_UPGRADE  | { id, money, health } | { op : "OBTAIN_UPGRADE", payload : "{ \"id\" : 1, \"health\" : \"880\", \"money\" : \"20\" }" }                    |  |
-| SET_MONEY  | { money } | { op : "SET_MONEY", payload : "{ \"money\" : 320 }" }                    |  |
+| SET_MONEY  | int | { op : "SET_MONEY", payload : 320 }                    |  |
