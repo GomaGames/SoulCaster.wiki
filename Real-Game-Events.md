@@ -6,7 +6,7 @@
 | resolution_capped_100 | after 100 attack actions, the next action opens this dialogue. | pay half your life                            | If cost is not paid, then all graphics degrade by 1, become blocky,and,low resolution. (Resolution can get real crappy). Mockup: https://projects.invisionapp.com/share/ZJFJT4ZBAV4#/screens/275915118                                                                            | Your maximum resolution has been bandwidth capped by LEVEL_DEGRADE. Pay 1/2 of your Life to restore?                          |
 | action_cap_200        | after 200 attack actions, the next action opens this dialogue. | pay half your life and half your money        | If cost is not paid, player cannot Attack. (They can just stand there). Whenever player touches "Attack" button, the same dialogue pops up again. Eventually, player will die if they do not pay. Mockup: https://projects.invisionapp.com/share/ZJFJT4ZBAV4#/screens/275913660   | You have reached 200 attacks. Pay with half your Gold and half your Life for more taps?                                       |
 
-for `resolution_capped_x`, each degradation lowers the value of `LEVEL_DEGRADE`
-1st non payment : "512kbps"
-2nd non payment : "128kbps"
+for `resolution_capped_x`, each degradation lowers the value of `LEVEL_DEGRADE`  
+1st non payment : "512kbps"  
+2nd non payment : "128kbps"  
 3rd non payment : "16kbps"
