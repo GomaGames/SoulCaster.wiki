@@ -26,4 +26,5 @@ Server can send any of these ops to client.
 |---------------|---------|--------------------------------------------|-------------------------------------------|
 | ECHO_RESPONSE | string  | { op : "ECHO_RESPONSE", payload : string } | only used for development                 |
 | ROOM_CREATED  | none    | { op : "ROOM_CREATED", payload : "XLRT" }  | store room code and switch to LobbyScreen |
+| JOIN_ROOM_ERROR| string    | { op : "JOIN_ROOM_ERROR", payload error message } |                                           |
 | PLAYER_JOINED   | none    | { op : "PLAYER_JOINED" }                     |                                           |
