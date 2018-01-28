@@ -33,7 +33,8 @@ Server can send any of these ops to client.
 | JOIN_ROOM_ERROR| string    | { op : "JOIN_ROOM_ERROR", payload error message } |                                           |
 | PLAYER_JOINED   | none    | { op : "PLAYER_JOINED" }                     |                                           |
 | GAME_STARTED    | { health, money, income } | { op : "GAME_STARTED", { "health" : 1000, "money" : 0, "income" : 5 } } }                      | transitions players to GameScreen      |
-| RECEIVE_ATTACK  | none    | { op : "RECEIVE_ATTACK", payload : "{ \"health\" : \"980\" }" }                    |  |
+| RECEIVE_ATTACK  | int    | { op : "RECEIVE_ATTACK", payload : "{ \"health\" : \"980\" }" }                    |  |
+| SENT_ATTACK  | int    | { op : "sent_ATTACK", payload : "{ \"health\" : \"380\" }" }                    |  other player's new health|
 | OBTAIN_UPGRADE  | { id, money, health } | { op : "OBTAIN_UPGRADE", payload : "{ \"id\" : 1, \"health\" : \"880\", \"money\" : \"20\" }" }                    |  |
 | SET_MONEY  | int | { op : "SET_MONEY", payload : 320 }                    |  |
 | DISCONNECT | none | { op : "DISCONNECT" } | Opponent disconnected |
