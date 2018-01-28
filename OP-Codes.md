@@ -34,3 +34,4 @@ Server can send any of these ops to client.
 | RECEIVE_ATTACK  | none    | { op : "RECEIVE_ATTACK", payload : "{ \"health\" : \"980\" }" }                    |  |
 | OBTAIN_UPGRADE  | { id, money, health } | { op : "OBTAIN_UPGRADE", payload : "{ \"id\" : 1, \"health\" : \"880\", \"money\" : \"20\" }" }                    |  |
 | SET_MONEY  | int | { op : "SET_MONEY", payload : 320 }                    |  |
+| DISCONNECT | none | { op : "DISCONNECT" } | Opponent disconnected |
